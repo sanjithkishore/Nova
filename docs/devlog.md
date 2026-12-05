@@ -46,3 +46,28 @@ Things I learned and mistakes I made go in [learnings.md](learnings.md).
 ### Next
 - Work through the Basics section of the Tour of Go.
 - Write a practice program in `playground/tour-basics`.
+
+## Day 2: 5 Dec 2026
+
+**Focus:** Moving my NOVA setup from Windows to Ubuntu
+
+### What I did
+- Switched my development machine from Windows to Ubuntu.
+- Installed Git, Go and VS Code with the Go extension.
+- Set my Git name and email.
+- Cloned the NOVA repository from GitHub.
+- Ran the hello program and confirmed Go 1.27.2 works.
+- Created an SSH key and added it to my GitHub account.
+- Switched the `origin` remote from HTTPS to SSH and confirmed the connection with `git fetch`.
+
+### Problems I hit
+- `go version` started downloading Go 1.27.2 the first time, because `go.mod` asks for a newer version than the one Ubuntu had installed.
+
+### Commits
+- `docs: add day 2 entry for Ubuntu setup`
+
+### Next
+- Work through the Basics section of the Tour of Go.
+- Write a practice program in `playground/tour-basics`.
+
+---
